@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — restr. Modern Dining</title>
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Favicon: 🍽️ -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">restr.</a>
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero gallery-hero">
+      <div class="hero-content">
+        <h1><span class="highlight">Gallery</span></h1>
+        <p class="subtitle">Explore the atmosphere, artistry, and signature dishes that define the restr. experience.</p>
+        <div class="hero-actions">
+          <a href="reservations.html" class="btn-primary">Book Your Table</a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <img src="https://picsum.photos/800/500?random=501" alt="Diners enjoying the ambiance" class="hero-image">
+        <div class="hero-img-deco"></div>
+      </div>
+    </section>
+    <section class="gallery-section">
+      <h2 class="gallery-title">Our Spaces &amp; Plates</h2>
+      <div class="gallery-grid">
+        <!-- Row 1 -->
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=511" alt="Elegant dining table at restr.">
+          <div class="gallery-caption">Elegant Table Setting</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=512" alt="Chef preparing gourmet entree">
+          <div class="gallery-caption">Our Chef in Action</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=513" alt="Guests enjoying fine dining">
+          <div class="gallery-caption">Lively Dinner Service</div>
+        </div>
+        <!-- Row 2 -->
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=514" alt="Contemporary bar area">
+          <div class="gallery-caption">Modern Bar Lounge</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=515" alt="Colorful signature cocktail">
+          <div class="gallery-caption">Signature Cocktails</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=516" alt="Sunset through restaurant windows">
+          <div class="gallery-caption">Golden Hour Views</div>
+        </div>
+        <!-- Row 3 -->
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=517" alt="Seasonal tasting menu">
+          <div class="gallery-caption">Seasonal Tasting Menu</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=518" alt="House-made dessert plate">
+          <div class="gallery-caption">House-Made Dessert</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/800/500?random=519" alt="Private dining room">
+          <div class="gallery-caption">Intimate Private Room</div>
+        </div>
+      </div>
+    </section>
+    <section class="cta-section">
+      <div class="cta-content">
+        <h2>Ready for Your restr. Moment?</h2>
+        <p>Reserve your seat and experience modern dining in person.</p>
+        <a href="reservations.html" class="btn-primary cta-btn">Make a Reservation</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">restr.</div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+      <div class="footer-meta">
+        <span>© 2024 restr. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

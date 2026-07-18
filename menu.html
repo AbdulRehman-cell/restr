@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | restr. — Modern Dining Experience</title>
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Favicon: 🍽️ -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">restr.</a>
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero menu-hero">
+      <div class="hero-content">
+        <h1>Our <span class="highlight">Menu</span></h1>
+        <p class="subtitle">A curated selection of seasonal dishes, local produce, and unforgettable flavors.</p>
+        <div class="hero-actions">
+          <a href="reservations.html" class="btn-primary">Book a Table</a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <img src="https://picsum.photos/800/500?random=321" alt="Signature dishes" class="hero-image">
+        <div class="hero-img-deco"></div>
+      </div>
+    </section>
+
+    <nav class="menu-nav" aria-label="Menu section navigation">
+      <ul>
+        <li><a href="#starters" class="active">Starters</a></li>
+        <li><a href="#mains">Mains</a></li>
+        <li><a href="#desserts">Desserts</a></li>
+        <li><a href="#drinks">Drinks</a></li>
+        <li><a href="#vegan">Vegan</a></li>
+      </ul>
+    </nav>
+
+    <section class="menu-section" id="starters">
+      <h2>Starters</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Citrus Cured Salmon</h3>
+            <p>Yuzu crème fraîche, crispy capers, microgreens</p>
+          </div>
+          <span class="menu-price">$15</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Heirloom Beet Carpaccio <span class="menu-vegan" title="Vegetarian">&bull;</span></h3>
+            <p>Whipped goat cheese, walnut gremolata, arugula</p>
+          </div>
+          <span class="menu-price">$13</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Oyster Trio</h3>
+            <p>Fresh Pacific oysters, mignonette, lemon, horseradish</p>
+          </div>
+          <span class="menu-price">$16</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Charred Broccolini <span class="menu-vegan" title="Vegan">&bull; Vegan</span></h3>
+            <p>Labneh, pine nut butter, preserved lemon</p>
+          </div>
+          <span class="menu-price">$12</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="mains">
+      <h2>Mains</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Pan-seared Sea Bass</h3>
+            <p>Ginger beurre blanc, braised fennel, sorrel</p>
+          </div>
+          <span class="menu-price">$32</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Spiced Lamb Loin</h3>
+            <p>Smoked eggplant, minted yogurt, harissa sauce</p>
+          </div>
+          <span class="menu-price">$34</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Wild Mushroom Tagliatelle <span class="menu-vegan" title="Vegetarian">&bull;</span></h3>
+            <p>Fresh truffle, parmesan fondue, chive blossom</p>
+          </div>
+          <span class="menu-price">$27</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Crispy Duck Breast</h3>
+            <p>Cherry jus, duck fat pommes purée, tender broccolini</p>
+          </div>
+          <span class="menu-price">$33</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="desserts">
+      <h2>Desserts</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Salted Caramel Mille-feuille</h3>
+            <p>Flaky pastry, Madagascar vanilla cream, dark chocolate</p>
+          </div>
+          <span class="menu-price">$12</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Buttermilk Panna Cotta <span class="menu-vegan" title="Gluten Free">&bull; GF</span></h3>
+            <p>Strawberry consommé, basil oil, candied pistachios</p>
+          </div>
+          <span class="menu-price">$11</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Roasted Fig Tart</h3>
+            <p>Almond cream, local honey, lemon verbena ice cream</p>
+          </div>
+          <span class="menu-price">$13</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="drinks">
+      <h2>Drinks</h2>
+      <div class="menu-grid menu-drinks">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>restr. Signature Cocktail</h3>
+            <p>Gin, elderflower, basil, cucumber, lemon twist</p>
+          </div>
+          <span class="menu-price">$14</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Summer Citrus Spritz</h3>
+            <p>Aperol, blood orange, prosecco, tonic</p>
+          </div>
+          <span class="menu-price">$13</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Single Origin Coffee</h3>
+            <p>Hot or iced</p>
+          </div>
+          <span class="menu-price">$5</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Herbal Teas</h3>
+            <p>Ask for today’s selection</p>
+          </div>
+          <span class="menu-price">$5</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="vegan">
+      <h2>Vegan Favorites</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Charred Broccolini</h3>
+            <p>Labneh, pine nut butter, preserved lemon</p>
+          </div>
+          <span class="menu-price">$12</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Garden Pea Soup</h3>
+            <p>Fresh peas, mint, coconut cream, crispy shallots</p>
+          </div>
+          <span class="menu-price">$11</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Roasted Cauliflower Steak</h3>
+            <p>Pickled raisins, caper salsa verde, pomegranate</p>
+          </div>
+          <span class="menu-price">$18</span>
+        </div>
+      </div>
+      <div class="menu-vegan-note">Please ask your server for gluten-free options.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">restr.</div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+      <div class="footer-meta">
+        <span>© 2024 restr. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

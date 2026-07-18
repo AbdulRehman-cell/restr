@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>restr. — Modern Dining Experience</title>
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Favicon: 🍽️ -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">restr.</a>
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Welcome to <span class="highlight">restr.</span></h1>
+        <p class="subtitle">Modern dining in the heart of your city.<br>Unforgettable tastes &amp; experiences.</p>
+        <div class="hero-actions">
+          <a href="menu.html" class="btn-primary">View Menu</a>
+          <a href="reservations.html" class="btn-secondary">Book a Table</a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <img src="https://picsum.photos/800/500?random=207" alt="Modern restaurant interior" class="hero-image">
+        <div class="hero-img-deco"></div>
+      </div>
+    </section>
+    <section class="features">
+      <div class="feature">
+        <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 48 48"><rect x="12" y="12" width="24" height="24" rx="8" fill="#fff7f0"/><path d="M20 24c0-2.2 1.8-4 4-4s4 1.8 4 4" stroke="#bc6c25"/><circle cx="24" cy="28" r="2" fill="#bc6c25"/></svg>
+        <h3>Curated Menu</h3>
+        <p>Seasonal classics &amp; inventive new flavors, crafted by our renowned chefs.</p>
+      </div>
+      <div class="feature">
+        <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 48 48"><rect x="3" y="16" width="42" height="24" rx="8" fill="#f5fcf6"/><path d="M24 24v8" stroke="#118ab2"/><circle cx="24" cy="20" r="2" fill="#118ab2"/></svg>
+        <h3>Easy Reservations</h3>
+        <p>Secure your table online in seconds with our convenient booking system.</p>
+      </div>
+      <div class="feature">
+        <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#f7faff"/><rect x="17" y="17" width="14" height="14" rx="4" fill="#4361ee"/></svg>
+        <h3>Stunning Ambience</h3>
+        <p>Enjoy a stylish, comfortable space perfect for every occasion and gathering.</p>
+      </div>
+    </section>
+    <section class="showcase">
+      <h2 class="showcase-title">Signature Dishes</h2>
+      <div class="showcase-grid">
+        <div class="showcase-item">
+          <img src="https://picsum.photos/800/500?random=301" alt="Gourmet dish">
+          <div class="showcase-caption">
+            <span>Seared Scallops, Yuzu Foam</span>
+          </div>
+        </div>
+        <div class="showcase-item">
+          <img src="https://picsum.photos/800/500?random=302" alt="Seasonal vegetarian plate">
+          <div class="showcase-caption">
+            <span>Garden Veg &amp; Pesto</span>
+          </div>
+        </div>
+        <div class="showcase-item">
+          <img src="https://picsum.photos/800/500?random=303" alt="Elegant dessert plate">
+          <div class="showcase-caption">
+            <span>Salted Caramel Mille-feuille</span>
+          </div>
+        </div>
+      </div>
+      <div class="showcase-more">
+        <a href="gallery.html" class="btn-secondary">See More in Gallery</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">restr.</div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+      <div class="footer-meta">
+        <span>© 2024 restr. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
