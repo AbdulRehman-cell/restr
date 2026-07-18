@@ -1,0 +1,10 @@
+version: 1
+services:
+  web:
+    type: web
+    env: docker
+    dockerfilePath: Dockerfile
+    healthCheckPath: /
+    resources:
+      cpu: "1"
+      memory: 512
